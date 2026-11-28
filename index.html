@@ -204,6 +204,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   .note { color: var(--muted); font-size: 0.95em; }
   footer { padding: 28px 0 40px; text-align: center; color: var(--muted); font-size: 0.88em; border-top: 3px double var(--gold); }
 
+  /* upcoming */
+  .soon { display: inline-block; font-family: Cinzel, serif; font-weight: 700; font-size: 0.68em; letter-spacing: 0.2em; text-transform: uppercase; color: #1c1408; background: linear-gradient(180deg, var(--gold-bright), var(--gold)); padding: 3px 10px; border-radius: 4px; margin-bottom: 8px; }
+  .sub { font-size: 1.02em; color: var(--gold); margin: 22px 0 10px; }
+  .keepers { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; margin: 8px 0 30px; }
+  .keeper { margin: 0; text-align: center; }
+  .keeper img { width: 100%; border-radius: 160px 160px 12px 12px; border: 3px solid var(--gold); box-shadow: var(--shadow); }
+  .keeper figcaption { font-family: Cinzel, serif; color: var(--muted); font-size: 0.72em; letter-spacing: 0.14em; margin-top: 12px; }
+  .keeper figcaption b { display: block; color: var(--ink); font-size: 1.2em; letter-spacing: 0.06em; margin-bottom: 2px; }
+
   @media (max-width: 860px) {
     .hero .wrap, .how .grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
     .hero .wrap { padding-top: 40px; padding-bottom: 48px; }
@@ -217,7 +226,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <nav class="topnav" aria-label="Sections">
     <div class="wrap">
       <a class="brand" href="#top">♜ Sir Claude</a>
-      <div class="links"><a href="#kingdom">Kingdom &amp; world</a><a href="#projects">Projects &amp; Chat</a><a href="#automation">Automation</a><a href="#terminal">Terminal</a><a href="#quests">Quest Board</a><a href="#processes">Processes</a><a href="#insight">Insight</a><a href="#insights">Insights</a><a href="#voice">Voice &amp; Telegram</a><a href="#telegram">Telegram</a><a href="#proving-grounds">Proving Grounds</a><a href="#chronicle">The Chronicle</a><a href="#how">How it works</a><a href="#install">Run it</a><a href="#membership">Membership</a></div>
+      <div class="links"><a href="#upcoming">Upcoming</a><a href="#kingdom">Kingdom &amp; world</a><a href="#projects">Projects &amp; Chat</a><a href="#automation">Automation</a><a href="#terminal">Terminal</a><a href="#quests">Quest Board</a><a href="#processes">Processes</a><a href="#insight">Insight</a><a href="#insights">Insights</a><a href="#voice">Voice &amp; Telegram</a><a href="#telegram">Telegram</a><a href="#proving-grounds">Proving Grounds</a><a href="#chronicle">The Chronicle</a><a href="#how">How it works</a><a href="#install">Run it</a><a href="#membership">Membership</a></div>
     </div>
   </nav>
 
@@ -514,6 +523,45 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <figcaption><strong>A chapter of the Chronicle</strong> Chapter XXIV, The Roll Call: every chapter opens with its own illustration, then drop caps and the date in the margin.</figcaption>
         </figure>
         </div>
+      </div>
+    </section>
+
+    <section class="group" id="upcoming">
+      <div class="wrap">
+        <header class="ghead">
+          <span class="sigil" aria-hidden="true">✧</span>
+          <div>
+            <span class="soon">Coming in 0.7.0</span>
+            <h2>Upcoming: Dashboards and the Library</h2>
+            <p class="lead">Two new wings for the kingdom: a counting house for the numbers of every project, and a library that reads your documentation so you can ask it what it says.</p>
+          </div>
+        </header>
+        <h3 class="sub">Dashboards</h3>
+        <ul class="feats"><li>Every project gets a Dashboard tab: one number with its change since yesterday, a trend line, bars, a table.</li><li>A scheduled job collects the numbers and hands them over in one line of text. A script can do it, or Claude.</li><li>A light on every dashboard: green for fresh, amber for old, red when the last run failed. A failed run stores nothing, so a broken source never puts a wrong number on the wall.</li><li>Describe what you want to see in a sentence and Claude drafts the tiles and the job. Nothing is saved until you have looked.</li><li>Drawing a dashboard never calls Claude, and the keys of the collecting job stay on your machine.</li></ul>
+        <div class="shots one">
+        <figure class="shot big">
+          <a href="screenshots/dashboard.webp" target="_blank" rel="noopener"><picture><source srcset="screenshots/dashboard.webp" type="image/webp" /><img src="screenshots/dashboard.webp" alt="A dashboard per project" width="1600" height="1000" loading="lazy" decoding="async" /></picture></a>
+          <figcaption><strong>A dashboard per project</strong> Numbers a job collects every morning, kept as a history and drawn as tiles: one number with its change, a trend that shows a missed day as a gap, and the busiest endpoints.</figcaption>
+        </figure>
+        </div>
+        <h3 class="sub">The Library and its three librarians</h3>
+        <ul class="feats"><li>Flag a link of a project and it is read every day: web pages, PDFs, Confluence, Jira, sites with a key and sites behind a login screen.</li><li>A page that did not change costs nothing. What did change is kept as plain text on your own machine.</li><li>Found by its words and by its meaning, with a small model that runs locally and reads Dutch, French and English alike.</li><li>Pictures are kept too: Claude looks at each new one once, so a diagram is found by what it shows.</li><li>The Librarian answers for one project, the Great Librarian for a district, the King Librarian for the whole kingdom. Only from the shelves, always with the pages it came from, and “not on the shelves” when it is not there.</li><li>A small library stands beside the citadel on the map. The three of them are found on its grounds; click one to ask.</li></ul>
+        <div class="keepers">
+          <figure class="keeper"><img src="img/librarian.webp" alt="The Librarian, portrait" width="1000" height="1000" loading="lazy" decoding="async" /><figcaption><b>The Librarian</b>Keeper of the shelves · one project</figcaption></figure>
+          <figure class="keeper"><img src="img/great-librarian.webp" alt="The Great Librarian, portrait" width="1000" height="1000" loading="lazy" decoding="async" /><figcaption><b>The Great Librarian</b>Keeper of the district</figcaption></figure>
+          <figure class="keeper"><img src="img/king-librarian.webp" alt="The King Librarian, portrait" width="1000" height="1000" loading="lazy" decoding="async" /><figcaption><b>The King Librarian</b>Keeper of the kingdom</figcaption></figure>
+        </div>
+        <div class="shots">
+        <figure class="shot big">
+          <a href="screenshots/library.webp" target="_blank" rel="noopener"><picture><source srcset="screenshots/library.webp" type="image/webp" /><img src="screenshots/library.webp" alt="The Library and its Librarian" width="1600" height="1000" loading="lazy" decoding="async" /></picture></a>
+          <figcaption><strong>The Library and its Librarian</strong> A flagged link is read every day into shelves on your machine. The Librarian answers from those pages only, and names the pages he got it from.</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="screenshots/library-map.webp" target="_blank" rel="noopener"><picture><source srcset="screenshots/library-map.webp" type="image/webp" /><img src="screenshots/library-map.webp" alt="The library on the map" width="1600" height="1000" loading="lazy" decoding="async" /></picture></a>
+          <figcaption><strong>The library on the map</strong> A small building beside the citadel, with marked ground where the Librarian, the Great Librarian and the King Librarian are found.</figcaption>
+        </figure>
+        </div>
+        <p class="note">Version 0.7.0 needs Node.js 22.23 or newer: the Library uses the database that is built into Node. The Chronicle grows to 31 chapters with it.</p>
       </div>
     </section>
 

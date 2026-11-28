@@ -21,6 +21,7 @@ The app itself is free to run. Its source code is closed; people who want GitHub
 - [Insights](https://bc3.github.io/sir-claude-website/#insights): cost and time spent per day, project, and model.
 - [Voice & Telegram](https://bc3.github.io/sir-claude-website/#voice): offline voice control and Telegram bot integration.
 - [Proving Grounds](https://bc3.github.io/sir-claude-website/#proving-grounds): benchmark prompts across Claude, GPT, Gemini, and other LLMs.
+- [Upcoming: Dashboards and the Library](https://bc3.github.io/sir-claude-website/#upcoming): coming in version 0.7.0. Per-project dashboards drawn from numbers a scheduled job collects, and a library that reads a project's linked documentation (web pages, PDFs, Confluence, Jira) every day so three librarian characters can answer questions from it with sources.
 - [The Chronicle](https://bc3.github.io/sir-claude-website/#chronicle): an illustrated, in-character changelog of the project's development.
 - [How it works](https://bc3.github.io/sir-claude-website/#how): architecture (Fastify server, Angular/three.js UI, Claude Code CLI) and tech stack.
 - [Run it](https://bc3.github.io/sir-claude-website/#install): install and run instructions (`npx sir-claude`).
@@ -34,6 +35,7 @@ The app itself is free to run. Its source code is closed; people who want GitHub
 - Source code: closed; access for members by request.
 - Platform: macOS primary; requires Node.js 22.12+ and the Claude Code CLI.
 - Network: binds to 127.0.0.1 only; no cloud account.
+- Upcoming (0.7.0): Dashboards per project and the Library with its three librarians; from that version Node.js 22.23+ is required.
 - Built by: Ben Croughs, using Claude Code.
 - Contact: GitHub https://github.com/bc3, Instagram https://www.instagram.com/sirclaude.dev/, email ben.croughs@telenet.be.
 
