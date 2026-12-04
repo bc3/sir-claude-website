@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-P9X2JVQN');</script>
+<!-- End Google Tag Manager -->
+<title>Claude Code cost tracking: cost and time per day, project and model · Sir Claude</title>
+<meta name="description" content="Track what Claude Code costs: cost, active time, sessions and prompts per day, per project and per model, from your local session files. Free, local, npx sir-claude." />
+<link rel="canonical" href="https://bc3.github.io/sir-claude-website/claude-code-cost-tracking/" />
+<link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Claude Code cost tracking: cost and time per day, project and model · Sir Claude" />
+<meta property="og:description" content="Track what Claude Code costs: cost, active time, sessions and prompts per day, per project and per model, from your local session files. Free, local, npx sir-claude." />
+<meta property="og:url" content="https://bc3.github.io/sir-claude-website/claude-code-cost-tracking/" />
+<meta property="og:image" content="https://bc3.github.io/sir-claude-website/screenshots/insights.webp" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Claude Code cost tracking: cost and time per day, project and model · Sir Claude" />
+<meta name="twitter:description" content="Track what Claude Code costs: cost, active time, sessions and prompts per day, per project and per model, from your local session files. Free, local, npx sir-claude." />
+<meta name="twitter:image" content="https://bc3.github.io/sir-claude-website/screenshots/insights.webp" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://bc3.github.io/sir-claude-website/claude-code-cost-tracking/",
+      "url": "https://bc3.github.io/sir-claude-website/claude-code-cost-tracking/",
+      "name": "Claude Code cost tracking: cost and time per day, project and model · Sir Claude",
+      "description": "Track what Claude Code costs: cost, active time, sessions and prompts per day, per project and per model, from your local session files. Free, local, npx sir-claude.",
+      "isPartOf": {
+        "@id": "https://bc3.github.io/sir-claude-website/#website"
+      },
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "Sir Claude",
+        "url": "https://bc3.github.io/sir-claude-website/",
+        "downloadUrl": "https://www.npmjs.com/package/sir-claude",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "macOS",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Sir Claude",
+          "item": "https://bc3.github.io/sir-claude-website/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Cost tracking",
+          "item": "https://bc3.github.io/sir-claude-website/claude-code-cost-tracking/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Sir Claude send my usage anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It runs on 127.0.0.1 and only reads Claude Code’s local files. Nothing is uploaded."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need an Anthropic API key?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It uses the files Claude Code already writes and your own claude login."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. npx sir-claude is free to run."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../assets/pages.css" />
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P9X2JVQN"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+  <nav class="topnav" aria-label="Pages">
+    <div class="wrap">
+      <a class="brand" href="../">♜ Sir Claude</a>
+      <div class="links"><a href="../claude-code-cost-tracking/" aria-current="page">Cost tracking</a><a href="../claude-code-telegram/">On your phone</a><a href="../manage-claude-code-sessions/">Many sessions</a><a href="../claude-code-dashboard/">Dashboard</a><a href="../members/">Members</a><a href="#install">Run it</a></div>
+    </div>
+  </nav>
+
+  <header class="pagehead">
+    <div class="wrap">
+      <p class="eyebrow">Claude Code cost tracking</p>
+      <h1>See what Claude Code costs, per day, project and model</h1>
+      <p class="lead">Sir Claude reads the session files Claude Code already keeps on your Mac and turns them into cost and time charts. No API key, no upload, no account.</p>
+      <div class="cta">
+        <a class="btn primary" href="#install" data-cta="install-top">Install free: npx sir-claude</a>
+        <a class="btn" href="https://www.instagram.com/sirclaude.dev/" data-cta="instagram-top">Follow on Instagram</a>
+      </div>
+      <div class="social">
+          <a href="https://www.instagram.com/sirclaude.dev/" data-cta="instagram-head">Instagram @sirclaude.dev</a>
+          <a href="https://www.npmjs.com/package/sir-claude" data-cta="npm-head"><img src="https://img.shields.io/npm/dw/sir-claude?label=npm%20downloads&amp;color=9c6f1c" alt="Weekly npm downloads of sir-claude" width="150" height="20" /></a>
+          <a href="https://github.com/bc3" data-cta="github-head">GitHub</a>
+        </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <h2>What you get</h2>
+      <ul class="feats">
+        <li>Four tiles: cost, active time, sessions and prompts, with the cost per prompt.</li>
+        <li>A bar per day, and the same data by project and by model. Click a bar to see the sessions behind it.</li>
+        <li>Ranges from Today (with a day picker) to the whole history; switch the charts between cost and time.</li>
+        <li>Filter everything to one project, to see what a single repository costs you.</li>
+        <li>Your 5-hour and weekly plan limits from the Claude Code status line, plus tokens per model and project, always in the top bar.</li>
+        <li>Sessions whose transcripts Claude Code has deleted are still counted, from the dashboard’s own history.</li>
+      </ul>
+      
+      <figure class="shot">
+        <a href="../screenshots/insights.webp" target="_blank" rel="noopener"><img src="../screenshots/insights.webp" alt="Insights: cost and active time per day, by project and by model" width="1600" height="1000" loading="lazy" decoding="async" /></a>
+        <figcaption>Insights: cost and active time per day, by project and by model, over the last 30 days.</figcaption>
+      </figure>
+      <h2>How the numbers are worked out</h2>
+      <p>Claude Code writes a transcript for every session in <code>~/.claude/</code>. Sir Claude reads those files on your machine and prices the tokens of each message at the API price of its model. Active time is the time you and Claude were working; pauses over five minutes are left out.</p>
+      <p class="note">On a Pro or Max plan the cost shown is what the same tokens would cost on the API, not what your plan bills. It is still the best way to see which project and which model use the most.</p>
+      <h2>Questions</h2>
+      <dl class="faq">
+        <dt>Does Sir Claude send my usage anywhere?</dt>
+        <dd>No. It runs on 127.0.0.1 and only reads Claude Code’s local files. Nothing is uploaded.</dd>
+        <dt>Do I need an Anthropic API key?</dt>
+        <dd>No. It uses the files Claude Code already writes and your own <code>claude</code> login.</dd>
+        <dt>Is it free?</dt>
+        <dd>Yes. <code>npx sir-claude</code> is free to run.</dd>
+      </dl>
+    </div>
+
+    <section class="install" id="install">
+      <div class="wrap">
+        <p class="eyebrow">Run it</p>
+        <h2>One command, free to run</h2>
+        <p>Needs Node.js 22.12 or newer and the Claude Code CLI, logged in. macOS is the main target.</p>
+        <div class="cmd">
+          <pre><code>npx sir-claude</code></pre>
+          <button class="btn primary" type="button" data-copy="npx sir-claude" data-cta="copy-install">Copy</button>
+        </div>
+        <p class="note">It opens on http://localhost:4300 and binds to 127.0.0.1 only. No account, no cloud. Package: <a href="https://www.npmjs.com/package/sir-claude" data-cta="npm-install">npmjs.com/package/sir-claude</a>.</p>
+        <div class="cta" style="margin-top:20px">
+          <a class="btn" href="https://www.instagram.com/sirclaude.dev/" data-cta="instagram-install">Follow @sirclaude.dev on Instagram</a>
+          <a class="btn" href="../members/" data-cta="members-install">Become a member</a>
+          <a class="btn" href="../" data-cta="tour-install">Take the full tour</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <nav aria-label="Site"><a href="../">Home</a><a href="../claude-code-cost-tracking/">Cost tracking</a><a href="../claude-code-telegram/">On your phone</a><a href="../manage-claude-code-sessions/">Many sessions</a><a href="../claude-code-dashboard/">Dashboard</a><a href="../members/">Members</a><a href="https://www.instagram.com/sirclaude.dev/">Instagram</a><a href="https://github.com/bc3">GitHub</a><a href="https://www.npmjs.com/package/sir-claude">npm</a><a href="../llms.txt">llms.txt</a></nav>
+      Built by Ben Croughs with Claude Code · Sir Claude is free to run; its source is closed, with access for members.
+    </div>
+  </footer>
+</body>
+</html>

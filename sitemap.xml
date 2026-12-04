@@ -2,6 +2,26 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://bc3.github.io/sir-claude-website/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://bc3.github.io/sir-claude-website/members/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://bc3.github.io/sir-claude-website/claude-code-cost-tracking/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://bc3.github.io/sir-claude-website/claude-code-telegram/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://bc3.github.io/sir-claude-website/manage-claude-code-sessions/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://bc3.github.io/sir-claude-website/claude-code-dashboard/</loc>
+    <lastmod>2026-12-04</lastmod>
   </url>
 </urlset>

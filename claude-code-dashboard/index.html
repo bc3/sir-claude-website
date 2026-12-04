@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-P9X2JVQN');</script>
+<!-- End Google Tag Manager -->
+<title>Claude Code dashboard: a free local dashboard for all your projects · Sir Claude</title>
+<meta name="description" content="A free, local dashboard for Claude Code: projects, sessions, terminals, scheduled jobs, git, files, usage and cost on one screen. Runs on 127.0.0.1 with npx sir-claude." />
+<link rel="canonical" href="https://bc3.github.io/sir-claude-website/claude-code-dashboard/" />
+<link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Claude Code dashboard: a free local dashboard for all your projects · Sir Claude" />
+<meta property="og:description" content="A free, local dashboard for Claude Code: projects, sessions, terminals, scheduled jobs, git, files, usage and cost on one screen. Runs on 127.0.0.1 with npx sir-claude." />
+<meta property="og:url" content="https://bc3.github.io/sir-claude-website/claude-code-dashboard/" />
+<meta property="og:image" content="https://bc3.github.io/sir-claude-website/screenshots/dashboard.webp" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Claude Code dashboard: a free local dashboard for all your projects · Sir Claude" />
+<meta name="twitter:description" content="A free, local dashboard for Claude Code: projects, sessions, terminals, scheduled jobs, git, files, usage and cost on one screen. Runs on 127.0.0.1 with npx sir-claude." />
+<meta name="twitter:image" content="https://bc3.github.io/sir-claude-website/screenshots/dashboard.webp" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://bc3.github.io/sir-claude-website/claude-code-dashboard/",
+      "url": "https://bc3.github.io/sir-claude-website/claude-code-dashboard/",
+      "name": "Claude Code dashboard: a free local dashboard for all your projects · Sir Claude",
+      "description": "A free, local dashboard for Claude Code: projects, sessions, terminals, scheduled jobs, git, files, usage and cost on one screen. Runs on 127.0.0.1 with npx sir-claude.",
+      "isPartOf": {
+        "@id": "https://bc3.github.io/sir-claude-website/#website"
+      },
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "Sir Claude",
+        "url": "https://bc3.github.io/sir-claude-website/",
+        "downloadUrl": "https://www.npmjs.com/package/sir-claude",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "macOS",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Sir Claude",
+          "item": "https://bc3.github.io/sir-claude-website/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Dashboard",
+          "item": "https://bc3.github.io/sir-claude-website/claude-code-dashboard/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which platforms does it run on?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "macOS is the main target. It needs Node.js 22.12 or newer and the Claude Code CLI, logged in."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it open source?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The source is closed, and the app is free to run. Members get access to the code on GitHub: become a member."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../assets/pages.css" />
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P9X2JVQN"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+  <nav class="topnav" aria-label="Pages">
+    <div class="wrap">
+      <a class="brand" href="../">♜ Sir Claude</a>
+      <div class="links"><a href="../claude-code-cost-tracking/">Cost tracking</a><a href="../claude-code-telegram/">On your phone</a><a href="../manage-claude-code-sessions/">Many sessions</a><a href="../claude-code-dashboard/" aria-current="page">Dashboard</a><a href="../members/">Members</a><a href="#install">Run it</a></div>
+    </div>
+  </nav>
+
+  <header class="pagehead">
+    <div class="wrap">
+      <p class="eyebrow">Claude Code dashboard</p>
+      <h1>A local dashboard for all your Claude Code projects</h1>
+      <p class="lead">Sir Claude is a free npm package that opens a web dashboard for every Claude Code project on your Mac: sessions, terminals, schedules, git, files, cost and usage, on one screen. It is drawn as a medieval kingdom, because work can be fun.</p>
+      <div class="cta">
+        <a class="btn primary" href="#install" data-cta="install-top">Install free: npx sir-claude</a>
+        <a class="btn" href="https://www.instagram.com/sirclaude.dev/" data-cta="instagram-top">Follow on Instagram</a>
+      </div>
+      <div class="social">
+          <a href="https://www.instagram.com/sirclaude.dev/" data-cta="instagram-head">Instagram @sirclaude.dev</a>
+          <a href="https://www.npmjs.com/package/sir-claude" data-cta="npm-head"><img src="https://img.shields.io/npm/dw/sir-claude?label=npm%20downloads&amp;color=9c6f1c" alt="Weekly npm downloads of sir-claude" width="150" height="20" /></a>
+          <a href="https://github.com/bc3" data-cta="github-head">GitHub</a>
+        </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <div class="cards">
+        <div class="card"><h3>Projects &amp; chat</h3><p>Every project gets a page with its commands, its Claude sessions as chats, and a terminal.</p></div>
+        <div class="card"><h3>Sessions</h3><p>One list of every chat that works or waits for you, and every running shell. <a href="../manage-claude-code-sessions/">More</a></p></div>
+        <div class="card"><h3>Cost &amp; usage</h3><p>Cost and time per day, project and model; plan limits in the top bar. <a href="../claude-code-cost-tracking/">More</a></p></div>
+        <div class="card"><h3>Automation</h3><p>Commands, reusable spells, and scheduled prompts or commands on a cron.</p></div>
+        <div class="card"><h3>Telegram &amp; voice</h3><p>Talk to it, or run it from your phone. <a href="../claude-code-telegram/">More</a></p></div>
+        <div class="card"><h3>Git &amp; files</h3><p>Branches, changes and diffs for every repository; browse and search any project.</p></div>
+      </div>
+      
+      <figure class="shot">
+        <a href="../screenshots/dashboard.webp" target="_blank" rel="noopener"><img src="../screenshots/dashboard.webp" alt="The Sir Claude kingdom map" width="1600" height="1000" loading="lazy" decoding="async" /></a>
+        <figcaption>The start page: each parent folder is a district, each project a building, each live Claude session a knight.</figcaption>
+      </figure>
+      <h2>Local only</h2>
+      <ul class="feats">
+        <li>A small Fastify server on 127.0.0.1 that checks Host and Origin on every request.</li>
+        <li>It reads Claude Code’s own files and uses your own <code>claude</code> login. No account, no cloud.</li>
+        <li>Everything it writes lives in <code>~/.claude-dashboard/</code>.</li>
+      </ul>
+      <h2>Getting started</h2>
+      <ol>
+        <li>Run <code>npx sir-claude</code> and open http://localhost:4300.</li>
+        <li>On the Projects page, add a parent folder such as <code>~/Sources</code>.</li>
+        <li>Every project up to two levels down appears on the map and in the lists.</li>
+      </ol>
+      <h2>Questions</h2>
+      <dl class="faq">
+        <dt>Which platforms does it run on?</dt>
+        <dd>macOS is the main target. It needs Node.js 22.12 or newer and the Claude Code CLI, logged in.</dd>
+        <dt>Is it open source?</dt>
+        <dd>The source is closed, and the app is free to run. Members get access to the code on GitHub: <a href="../members/">become a member</a>.</dd>
+      </dl>
+    </div>
+
+    <section class="install" id="install">
+      <div class="wrap">
+        <p class="eyebrow">Run it</p>
+        <h2>One command, free to run</h2>
+        <p>Needs Node.js 22.12 or newer and the Claude Code CLI, logged in. macOS is the main target.</p>
+        <div class="cmd">
+          <pre><code>npx sir-claude</code></pre>
+          <button class="btn primary" type="button" data-copy="npx sir-claude" data-cta="copy-install">Copy</button>
+        </div>
+        <p class="note">It opens on http://localhost:4300 and binds to 127.0.0.1 only. No account, no cloud. Package: <a href="https://www.npmjs.com/package/sir-claude" data-cta="npm-install">npmjs.com/package/sir-claude</a>.</p>
+        <div class="cta" style="margin-top:20px">
+          <a class="btn" href="https://www.instagram.com/sirclaude.dev/" data-cta="instagram-install">Follow @sirclaude.dev on Instagram</a>
+          <a class="btn" href="../members/" data-cta="members-install">Become a member</a>
+          <a class="btn" href="../" data-cta="tour-install">Take the full tour</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <nav aria-label="Site"><a href="../">Home</a><a href="../claude-code-cost-tracking/">Cost tracking</a><a href="../claude-code-telegram/">On your phone</a><a href="../manage-claude-code-sessions/">Many sessions</a><a href="../claude-code-dashboard/">Dashboard</a><a href="../members/">Members</a><a href="https://www.instagram.com/sirclaude.dev/">Instagram</a><a href="https://github.com/bc3">GitHub</a><a href="https://www.npmjs.com/package/sir-claude">npm</a><a href="../llms.txt">llms.txt</a></nav>
+      Built by Ben Croughs with Claude Code · Sir Claude is free to run; its source is closed, with access for members.
+    </div>
+  </footer>
+</body>
+</html>

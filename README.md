@@ -17,3 +17,7 @@ Then open http://localhost:8000.
 - `index.html` — the full landing page (hero, kingdom flyover, feature tour, the upcoming section, how-it-works, install, membership)
 - `img/`, `screenshots/`, `architecture.png` — product screenshots and diagram
 - `robots.txt`, `sitemap.xml`, `favicon.svg` — on-page SEO basics
+- `members/` — members & teams page (what members get, how to request)
+- `claude-code-cost-tracking/`, `claude-code-telegram/`, `manage-claude-code-sessions/`, `claude-code-dashboard/` — use-case landing pages; they share `assets/pages.css`
+- `assets/site.js` — CTA click tracking (`data-cta="…"` → GTM `cta_click` event) and the install copy button; set `GOATCOUNTER` in it to switch on cookie-free GoatCounter visit counts
+- `.github/ISSUE_TEMPLATE/membership.yml` — the membership request form linked from the site
