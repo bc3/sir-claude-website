@@ -1,0 +1,26 @@
+name: Membership request
+description: Ask for a free Sir Claude membership (source access on GitHub, early features, a direct line).
+title: "Membership request: "
+labels: ["membership"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Membership is free. This issue is public; if you would rather keep it private, email ben.croughs@telenet.be or DM @sirclaude.dev on Instagram instead.
+  - type: input
+    id: github
+    attributes:
+      label: GitHub username(s)
+      description: For a team, list everyone who should get access.
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: What do you use Claude Code for?
+      description: One or two lines is plenty.
+  - type: input
+    id: instagram
+    attributes:
+      label: Instagram handle (optional)
+      description: If you would like a shout-out when you show what you built.

@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-P9X2JVQN');</script>
+<!-- End Google Tag Manager -->
+<title>Manage many Claude Code sessions in one place · Sir Claude</title>
+<meta name="description" content="Keep track of many Claude Code sessions across projects: one list of every chat that works or waits for you, every running shell, and the full history of every session. Free and local." />
+<link rel="canonical" href="https://bc3.github.io/sir-claude-website/manage-claude-code-sessions/" />
+<link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Manage many Claude Code sessions in one place · Sir Claude" />
+<meta property="og:description" content="Keep track of many Claude Code sessions across projects: one list of every chat that works or waits for you, every running shell, and the full history of every session. Free and local." />
+<meta property="og:url" content="https://bc3.github.io/sir-claude-website/manage-claude-code-sessions/" />
+<meta property="og:image" content="https://bc3.github.io/sir-claude-website/screenshots/processes.webp" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Manage many Claude Code sessions in one place · Sir Claude" />
+<meta name="twitter:description" content="Keep track of many Claude Code sessions across projects: one list of every chat that works or waits for you, every running shell, and the full history of every session. Free and local." />
+<meta name="twitter:image" content="https://bc3.github.io/sir-claude-website/screenshots/processes.webp" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://bc3.github.io/sir-claude-website/manage-claude-code-sessions/",
+      "url": "https://bc3.github.io/sir-claude-website/manage-claude-code-sessions/",
+      "name": "Manage many Claude Code sessions in one place · Sir Claude",
+      "description": "Keep track of many Claude Code sessions across projects: one list of every chat that works or waits for you, every running shell, and the full history of every session. Free and local.",
+      "isPartOf": {
+        "@id": "https://bc3.github.io/sir-claude-website/#website"
+      },
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "Sir Claude",
+        "url": "https://bc3.github.io/sir-claude-website/",
+        "downloadUrl": "https://www.npmjs.com/package/sir-claude",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "macOS",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Sir Claude",
+          "item": "https://bc3.github.io/sir-claude-website/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Many sessions",
+          "item": "https://bc3.github.io/sir-claude-website/manage-claude-code-sessions/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does it find sessions I started in my own terminal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. It reads Claude Code’s own session files, so sessions from the terminal, the desktop app and IDEs show up too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. npx sir-claude is free to run."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../assets/pages.css" />
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P9X2JVQN"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+  <nav class="topnav" aria-label="Pages">
+    <div class="wrap">
+      <a class="brand" href="../">♜ Sir Claude</a>
+      <div class="links"><a href="../claude-code-cost-tracking/">Cost tracking</a><a href="../claude-code-telegram/">On your phone</a><a href="../manage-claude-code-sessions/" aria-current="page">Many sessions</a><a href="../claude-code-dashboard/">Dashboard</a><a href="../members/">Members</a><a href="#install">Run it</a></div>
+    </div>
+  </nav>
+
+  <header class="pagehead">
+    <div class="wrap">
+      <p class="eyebrow">Many Claude Code sessions</p>
+      <h1>Every Claude Code session, across every project, in one list</h1>
+      <p class="lead">Five repositories, eight terminals, three chats waiting for an answer somewhere. Sir Claude finds them all and shows what each one is doing, so nothing sits waiting for you unnoticed.</p>
+      <div class="cta">
+        <a class="btn primary" href="#install" data-cta="install-top">Install free: npx sir-claude</a>
+        <a class="btn" href="https://www.instagram.com/sirclaude.dev/" data-cta="instagram-top">Follow on Instagram</a>
+      </div>
+      <div class="social">
+          <a href="https://www.instagram.com/sirclaude.dev/" data-cta="instagram-head">Instagram @sirclaude.dev</a>
+          <a href="https://www.npmjs.com/package/sir-claude" data-cta="npm-head"><img src="https://img.shields.io/npm/dw/sir-claude?label=npm%20downloads&amp;color=9c6f1c" alt="Weekly npm downloads of sir-claude" width="150" height="20" /></a>
+          <a href="https://github.com/bc3" data-cta="github-head">GitHub</a>
+        </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <h2>The Processes page</h2>
+      <ul class="feats">
+        <li>Every Claude chat that is working, waiting for your reply, or waiting with a question, plus every running shell.</li>
+        <li>One row per conversation, with the last prompt of a chat or the last command typed in a shell. Click a row to jump to its window.</li>
+        <li>Filters for All, Chats, Shells and Waiting, each with a count.</li>
+        <li>Close a waiting chat to take it off the list; the conversation stays in the project’s Chat tab, and a new reply brings it back.</li>
+      </ul>
+      
+      <figure class="shot">
+        <a href="../screenshots/processes.webp" target="_blank" rel="noopener"><img src="../screenshots/processes.webp" alt="The Processes page in Sir Claude" width="1600" height="1000" loading="lazy" decoding="async" /></a>
+        <figcaption>Processes: every chat that works or waits for you and every running shell in one list.</figcaption>
+      </figure>
+      <h2>Every session of a project reads like a chat</h2>
+      <ul class="feats">
+        <li>The Chat tab of a project shows every Claude session of that folder, started from the dashboard, the terminal, the desktop app or the IDE.</li>
+        <li>Full history with tool calls as compact chips; continue any thread with a composer, model picker and auto-approve.</li>
+        <li>Any chat can continue in the real interactive Claude Code CLI with one click, in the built-in terminal, Terminal, iTerm2 or Warp.</li>
+      </ul>
+      <h2>And on the map</h2>
+      <p>On the start page your folders are buildings and live Claude sessions are knights at work, so you can see at a glance where Claude is busy. Sir Claude announces finished sessions out loud, and Telegram can push them to your phone.</p>
+      
+      <figure class="shot">
+        <a href="../screenshots/dashboard.webp" target="_blank" rel="noopener"><img src="../screenshots/dashboard.webp" alt="The Sir Claude kingdom map" width="1600" height="1000" loading="lazy" decoding="async" /></a>
+        <figcaption>The kingdom: each project is a building, each live Claude session a knight at work.</figcaption>
+      </figure>
+      <h2>Questions</h2>
+      <dl class="faq">
+        <dt>Does it find sessions I started in my own terminal?</dt>
+        <dd>Yes. It reads Claude Code’s own session files, so sessions from the terminal, the desktop app and IDEs show up too.</dd>
+        <dt>Is it free?</dt>
+        <dd>Yes. <code>npx sir-claude</code> is free to run.</dd>
+      </dl>
+    </div>
+
+    <section class="install" id="install">
+      <div class="wrap">
+        <p class="eyebrow">Run it</p>
+        <h2>One command, free to run</h2>
+        <p>Needs Node.js 22.12 or newer and the Claude Code CLI, logged in. macOS is the main target.</p>
+        <div class="cmd">
+          <pre><code>npx sir-claude</code></pre>
+          <button class="btn primary" type="button" data-copy="npx sir-claude" data-cta="copy-install">Copy</button>
+        </div>
+        <p class="note">It opens on http://localhost:4300 and binds to 127.0.0.1 only. No account, no cloud. Package: <a href="https://www.npmjs.com/package/sir-claude" data-cta="npm-install">npmjs.com/package/sir-claude</a>.</p>
+        <div class="cta" style="margin-top:20px">
+          <a class="btn" href="https://www.instagram.com/sirclaude.dev/" data-cta="instagram-install">Follow @sirclaude.dev on Instagram</a>
+          <a class="btn" href="../members/" data-cta="members-install">Become a member</a>
+          <a class="btn" href="../" data-cta="tour-install">Take the full tour</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <nav aria-label="Site"><a href="../">Home</a><a href="../claude-code-cost-tracking/">Cost tracking</a><a href="../claude-code-telegram/">On your phone</a><a href="../manage-claude-code-sessions/">Many sessions</a><a href="../claude-code-dashboard/">Dashboard</a><a href="../members/">Members</a><a href="https://www.instagram.com/sirclaude.dev/">Instagram</a><a href="https://github.com/bc3">GitHub</a><a href="https://www.npmjs.com/package/sir-claude">npm</a><a href="../llms.txt">llms.txt</a></nav>
+      Built by Ben Croughs with Claude Code · Sir Claude is free to run; its source is closed, with access for members.
+    </div>
+  </footer>
+</body>
+</html>

@@ -27,12 +27,21 @@ The app itself is free to run. Its source code is closed; people who want GitHub
 - [Run it](https://bc3.github.io/sir-claude-website/#install): install and run instructions (`npx sir-claude`).
 - [Membership / contact](https://bc3.github.io/sir-claude-website/#membership): how to request source access or get in touch.
 
+## Use-case pages
+
+- [Claude Code cost tracking](https://bc3.github.io/sir-claude-website/claude-code-cost-tracking/): cost, active time, sessions and prompts per day, project and model, from Claude Code's local session files.
+- [Claude Code on your phone (Telegram)](https://bc3.github.io/sir-claude-website/claude-code-telegram/): send prompts and commands to any project from Telegram, one topic per project, with pushes when Claude finishes or waits.
+- [Managing many Claude Code sessions](https://bc3.github.io/sir-claude-website/manage-claude-code-sessions/): one list of every chat that works or waits for you and every running shell, across projects.
+- [Claude Code dashboard](https://bc3.github.io/sir-claude-website/claude-code-dashboard/): overview of the free local dashboard and how to get started.
+- [Members & teams](https://bc3.github.io/sir-claude-website/members/): what members get (source access, early features, a direct line, shout-outs) and how to request a free membership by Instagram DM, GitHub issue or email.
+
 ## Facts
 
 - Product: Sir Claude, a local dashboard for Claude Code projects.
 - Distribution: npm package `sir-claude`, run with `npx sir-claude` (default http://localhost:4300).
 - Cost to run: free.
 - Source code: closed; access for members by request.
+- Membership: free, for individuals and teams; members get source access on GitHub, early features, a direct line to the maker and shout-outs. Request: Instagram DM to @sirclaude.dev, a GitHub issue at https://github.com/bc3/sir-claude-website/issues/new?template=membership.yml, or email.
 - Platform: macOS primary; requires Node.js 22.12+ and the Claude Code CLI.
 - Network: binds to 127.0.0.1 only; no cloud account.
 - Upcoming (0.7.0): Dashboards per project and the Library with its three librarians; from that version Node.js 22.23+ is required.

@@ -213,6 +213,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   .keeper figcaption { font-family: Cinzel, serif; color: var(--muted); font-size: 0.72em; letter-spacing: 0.14em; margin-top: 12px; }
   .keeper figcaption b { display: block; color: var(--ink); font-size: 1.2em; letter-spacing: 0.06em; margin-bottom: 2px; }
 
+  /* social strip, use cases */
+  .social { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 18px; font-size: 0.92em; color: var(--muted); }
+  .social a { color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--edge); }
+  .social a:hover { color: var(--gold); }
+  .social img { display: inline-block; height: 20px; width: auto; vertical-align: middle; }
+  .uses a.pillar { text-decoration: none; color: inherit; }
+  .uses a.pillar:hover h3 { text-decoration: underline; }
+  footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px; margin-bottom: 12px; }
+  footer a { color: var(--muted); }
+
   @media (max-width: 860px) {
     .hero .wrap, .how .grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
     .hero .wrap { padding-top: 40px; padding-bottom: 48px; }
@@ -226,7 +236,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <nav class="topnav" aria-label="Sections">
     <div class="wrap">
       <a class="brand" href="#top">♜ Sir Claude</a>
-      <div class="links"><a href="#upcoming">Upcoming</a><a href="#kingdom">Kingdom &amp; world</a><a href="#projects">Projects &amp; Chat</a><a href="#automation">Automation</a><a href="#terminal">Terminal</a><a href="#quests">Quest Board</a><a href="#processes">Processes</a><a href="#insight">Insight</a><a href="#insights">Insights</a><a href="#voice">Voice &amp; Telegram</a><a href="#telegram">Telegram</a><a href="#proving-grounds">Proving Grounds</a><a href="#chronicle">The Chronicle</a><a href="#how">How it works</a><a href="#install">Run it</a><a href="#membership">Membership</a></div>
+      <div class="links"><a href="#upcoming">Upcoming</a><a href="#kingdom">Kingdom &amp; world</a><a href="#projects">Projects &amp; Chat</a><a href="#automation">Automation</a><a href="#terminal">Terminal</a><a href="#quests">Quest Board</a><a href="#processes">Processes</a><a href="#insight">Insight</a><a href="#insights">Insights</a><a href="#voice">Voice &amp; Telegram</a><a href="#telegram">Telegram</a><a href="#proving-grounds">Proving Grounds</a><a href="#chronicle">The Chronicle</a><a href="#how">How it works</a><a href="#install">Run it</a><a href="#membership">Membership</a><a href="members/">Members &amp; teams</a></div>
     </div>
   </nav>
 
@@ -239,7 +249,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p class="note" style="margin:0 0 28px;max-width:34em;">In plain terms: Sir Claude is a free npm package (<code>npx sir-claude</code>) that opens a local web dashboard for all your Claude Code projects — no account, no cloud, macOS is the main target. It is free to run; its source code is closed, with access for members by request.</p>
         <div class="cta">
           <a class="btn primary" href="#kingdom">Take the tour</a>
-          <a class="btn" href="#install">Run it</a>
+          <a class="btn" href="#install" data-cta="install-top">Run it</a>
+          <a class="btn" href="https://www.instagram.com/sirclaude.dev/" data-cta="instagram-top">Follow on Instagram</a>
+        </div>
+        <div class="social">
+          <a href="https://www.instagram.com/sirclaude.dev/" data-cta="instagram-head">Instagram @sirclaude.dev</a>
+          <a href="https://www.npmjs.com/package/sir-claude" data-cta="npm-head"><img src="https://img.shields.io/npm/dw/sir-claude?label=npm%20downloads&amp;color=9c6f1c" alt="Weekly npm downloads of sir-claude" width="150" height="20" /></a>
+          <a href="https://github.com/bc3" data-cta="github-head">GitHub</a>
         </div>
       </div>
       <figure class="portrait">
@@ -599,7 +615,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p class="eyebrow">Run it</p>
         <h2>Raise your own kingdom</h2>
         <p>One command. Needs Node.js 22.12 or newer and the Claude Code CLI, logged in. macOS is the main target.</p>
-<pre><code>npx sir-claude                <span class="c"># http://localhost:4300, 127.0.0.1 only</span>
+<pre data-cta="install-command"><code>npx sir-claude                <span class="c"># http://localhost:4300, 127.0.0.1 only</span>
 npx sir-claude --port 4400    <span class="c"># another port</span></code></pre>
         <p class="note">Open the UI, add a parent folder such as <code>~/Sources</code> on the Projects page, and every project up to two levels down appears on the map. The dashboard only reads Claude Code’s files; everything it writes lives in <code>~/.claude-dashboard/</code>. Package: <a href="https://www.npmjs.com/package/sir-claude">npmjs.com/package/sir-claude</a>.</p>
         <details class="src">
@@ -616,22 +632,39 @@ npm run install-service                            <span class="c"># keep it run
       </div>
     </section>
 
+    <section class="group" id="use-cases">
+      <div class="wrap">
+        <p class="eyebrow">What people use it for</p>
+        <h2>Use cases</h2>
+        <div class="pillars uses" style="padding-top:20px">
+          <a class="pillar" href="claude-code-cost-tracking/" data-cta="usecase-cost"><h3>Claude Code cost tracking</h3><p>Cost and time per day, per project and per model.</p></a>
+          <a class="pillar" href="claude-code-telegram/" data-cta="usecase-telegram"><h3>Claude Code on your phone</h3><p>Prompts, commands and pushes through Telegram.</p></a>
+          <a class="pillar" href="manage-claude-code-sessions/" data-cta="usecase-sessions"><h3>Many Claude Code sessions</h3><p>Every chat and shell that works or waits for you, in one list.</p></a>
+          <a class="pillar" href="claude-code-dashboard/" data-cta="usecase-dashboard"><h3>A Claude Code dashboard</h3><p>Projects, sessions, git, files and schedules on one screen.</p></a>
+        </div>
+      </div>
+    </section>
+
     <section class="install" id="membership" style="background:var(--bg); border-top:3px double var(--gold); border-bottom:none;">
       <div class="wrap">
         <p class="eyebrow">Join the round table</p>
         <h2>Become a member</h2>
-        <p>Sir Claude is closed source, but members get access to the code on GitHub. Send a raven by whichever means you prefer.</p>
+        <p>Sir Claude is closed source, but members get access to the code on GitHub, early features, a direct line to the maker and shout-outs. Membership is free, for people and for teams. Send a raven by whichever means you prefer.</p>
         <div class="cta" style="margin-top:20px;">
-          <a class="btn primary" href="https://www.instagram.com/sirclaude.dev/">DM on Instagram</a>
-          <a class="btn" href="https://github.com/bc3">Find us on GitHub</a>
-          <a class="btn" href="mailto:ben.croughs@telenet.be">Send a letter</a>
+          <a class="btn primary" href="https://ig.me/m/sirclaude.dev" data-cta="members-request-instagram">DM on Instagram</a>
+          <a class="btn" href="https://github.com/bc3/sir-claude-website/issues/new?template=membership.yml" data-cta="members-request-github">Request on GitHub</a>
+          <a class="btn" href="mailto:ben.croughs@telenet.be?subject=Sir%20Claude%20membership" data-cta="members-request-email">Send a letter</a>
+          <a class="btn" href="members/" data-cta="members-page">What members get</a>
         </div>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="wrap">Built by Ben Croughs with Claude Code · Art: KayKit by Kay Lousberg (CC0) · Fonts: Cinzel &amp; EB Garamond · <a href="llms.txt">llms.txt</a></div>
+    <div class="wrap">
+      <nav aria-label="Site"><a href="claude-code-cost-tracking/">Cost tracking</a><a href="claude-code-telegram/">On your phone</a><a href="manage-claude-code-sessions/">Many sessions</a><a href="claude-code-dashboard/">Dashboard</a><a href="members/">Members &amp; teams</a><a href="https://www.instagram.com/sirclaude.dev/">Instagram</a><a href="https://www.npmjs.com/package/sir-claude">npm</a></nav>
+      Built by Ben Croughs with Claude Code · Art: KayKit by Kay Lousberg (CC0) · Fonts: Cinzel &amp; EB Garamond · <a href="llms.txt">llms.txt</a></div>
   </footer>
 
+<script src="assets/site.js" defer></script>
 </body></html>
