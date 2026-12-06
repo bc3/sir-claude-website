@@ -1,6 +1,6 @@
 // CTA-click measurement, plus the copy button on install commands.
 //
-// Analytics run through one path only: Google Tag Manager (GTM-P9X2JVQN),
+// Analytics run through one path only: Google Tag Manager (GTM-NPSSCPXG),
 // which loads GA4 (G-V15WDH52MZ). Every element with data-cta="name" pushes
 // a `cta_click` event to the GTM dataLayer with:
 //   cta  - the data-cta name, e.g. "x-top", "instagram-head", "install-top"

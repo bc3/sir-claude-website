@@ -19,5 +19,5 @@ Then open http://localhost:8000.
 - `robots.txt`, `sitemap.xml`, `favicon.svg` — on-page SEO basics
 - `members/` — members & teams page (what members get, how to request)
 - `claude-code-cost-tracking/`, `claude-code-telegram/`, `manage-claude-code-sessions/`, `claude-code-dashboard/` — use-case landing pages; they share `assets/pages.css`
-- `assets/site.js` — CTA click tracking (`data-cta="…"` → GTM `cta_click` event with `cta` and `page`, forwarded to GA4 G-V15WDH52MZ by GTM-P9X2JVQN) and the install copy button
+- `assets/site.js` — CTA click tracking (`data-cta="…"` → GTM `cta_click` event with `cta` and `page`, forwarded to GA4 G-V15WDH52MZ by GTM-NPSSCPXG) and the install copy button
 - `.github/ISSUE_TEMPLATE/membership.yml` — the membership request form linked from the site
