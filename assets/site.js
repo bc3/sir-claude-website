@@ -1,28 +1,14 @@
-// Visit and CTA-click measurement, plus the copy button on install commands.
+// CTA-click measurement, plus the copy button on install commands.
 //
-// - Every element with data-cta="name" sends a `cta_click` event to the
-//   Google Tag Manager dataLayer that the site already loads.
-// - GoatCounter (no cookies, no personal data) is loaded as soon as
-//   GOATCOUNTER is set to the count URL of the site's GoatCounter account,
-//   e.g. 'https://sirclaude.goatcounter.com/count'. It then counts page
-//   visits, and CTA clicks as events named "cta-<name>".
+// Analytics run through one path only: Google Tag Manager (GTM-P9X2JVQN),
+// which loads GA4 (G-V15WDH52MZ). Every element with data-cta="name" pushes
+// a `cta_click` event to the GTM dataLayer with:
+//   cta  - the data-cta name, e.g. "x-top", "instagram-head", "install-top"
+//   page - location.pathname of the page the click happened on
+// GTM forwards it to GA4 once a `cta_click` trigger and GA4 event tag exist.
 (function () {
-  var GOATCOUNTER = '';
-
-  if (GOATCOUNTER) {
-    var s = document.createElement('script');
-    s.async = true;
-    s.src = 'https://gc.zgo.at/count.js';
-    s.setAttribute('data-goatcounter', GOATCOUNTER);
-    document.head.appendChild(s);
-  }
-
   function track(name) {
-    var page = location.pathname;
-    (window.dataLayer = window.dataLayer || []).push({ event: 'cta_click', cta: name, page: page });
-    if (window.goatcounter && window.goatcounter.count) {
-      window.goatcounter.count({ path: 'cta-' + name, title: name + ' on ' + page, event: true });
-    }
+    (window.dataLayer = window.dataLayer || []).push({ event: 'cta_click', cta: name, page: location.pathname });
   }
 
   document.addEventListener('click', function (e) {
