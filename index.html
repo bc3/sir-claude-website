@@ -240,7 +240,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <nav class="topnav" aria-label="Sections">
     <div class="wrap">
       <a class="brand" href="#top">♜ Sir Claude</a>
-      <div class="links"><a href="#upcoming">Upcoming</a><a href="#kingdom">Kingdom &amp; world</a><a href="#projects">Projects &amp; Chat</a><a href="#automation">Automation</a><a href="#terminal">Terminal</a><a href="#quests">Quest Board</a><a href="#processes">Processes</a><a href="#insight">Insight</a><a href="#insights">Insights</a><a href="#voice">Voice &amp; Telegram</a><a href="#telegram">Telegram</a><a href="#proving-grounds">Proving Grounds</a><a href="#chronicle">The Chronicle</a><a href="#how">How it works</a><a href="#install">Run it</a><a href="#membership" data-cta="membership-nav">Membership</a><a href="members/" data-cta="members-nav" target="_blank" rel="noopener">Members &amp; teams</a></div>
+      <div class="links"><a href="#slack">New: Slack</a><a href="#upcoming">Upcoming</a><a href="#kingdom">Kingdom &amp; world</a><a href="#projects">Projects &amp; Chat</a><a href="#automation">Automation</a><a href="#terminal">Terminal</a><a href="#quests">Quest Board</a><a href="#processes">Processes</a><a href="#insight">Insight</a><a href="#insights">Insights</a><a href="#voice">Voice &amp; Telegram</a><a href="#telegram">Telegram</a><a href="#proving-grounds">Proving Grounds</a><a href="#library">Dashboards &amp; Library</a><a href="#chronicle">The Chronicle</a><a href="#how">How it works</a><a href="#install">Run it</a><a href="#membership" data-cta="membership-nav">Membership</a><a href="members/" data-cta="members-nav" target="_blank" rel="noopener">Members &amp; teams</a></div>
     </div>
   </nav>
 
@@ -292,6 +292,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p class="rule">✦ ✦ ✦</p>
     </div>
 
+    <section class="group" id="slack">
+      <div class="wrap">
+        <header class="ghead">
+          <span class="sigil" aria-hidden="true">#</span>
+          <div>
+            <span class="soon">New in 0.8.0</span>
+            <h2>Slack: tag Sir Claude</h2>
+            <p class="lead">Your team discusses it in a thread; you tag him, and Claude Code answers right there, from the right project.</p>
+          </div>
+        </header>
+        <ul class="feats"><li>Tag <code>@sir-claude</code> in a channel or thread: the whole thread goes along. Name the project, or give the channel one in the Config page.</li><li>One thread stays one Claude chat, so a second tag continues where he left off.</li><li>Only you can give orders, paired with a code from the dashboard.</li><li>Runs from Slack only read the project: no edits, shell, web or MCP, and the usual key files are closed. Everyone in the channel sees the answer, and secrets written in ordinary source files can still be read.</li><li>A Slack page logs every message in and out, with a link to the chat behind it.</li><li>Uses your own Slack app in Socket Mode: nothing has to be reachable from outside, and the dashboard must be running.</li></ul>
+      </div>
+    </section>
+
     <section class="group" id="kingdom">
       <div class="wrap">
         <header class="ghead">
@@ -301,7 +315,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <p class="lead">The start page is a three.js god view in the spirit of Warcraft II. Your disk becomes a map you can read at a glance.</p>
           </div>
         </header>
-        <ul class="feats"><li>Each parent folder is a walled district, each project a building; size follows activity, colour follows status.</li><li>Live Claude sessions are knights at work, agents walk the streets as townsfolk, scheduled jobs are glowing hourglasses.</li><li>RTS controls: minimap, selection portrait, a 3×3 command grid with hotkeys, box-select, drag buildings to move them.</li><li>A landscape to the horizon: forest belt, rocks, rivers, beaches and open sea, with dawn, day, dusk, night and weather.</li><li>Themes: Classic, Halloween (dead groves, pumpkins, graves, ghosts), Winter and Christmas, or Auto, which picks by the date.</li><li>Many building kinds for projects (nine more were just added), shown again on the project page, and a map that adapts its quality so a full-screen kingdom stays smooth.</li><li>Buttons that move: hover and press animations across the commands, spells and panels.</li><li>Wandering folk (Gerald the Lost Bard, Old Mags the Swamp Witch, Brother Tobias) say something when clicked.</li><li>The Armoury browses the whole KayKit collection (4,000+ CC0 models) and shows what the kingdom uses.</li></ul>
+        <ul class="feats"><li>Each parent folder is a walled district, each project a building; size follows activity, colour follows status.</li><li>Live Claude sessions are knights at work, agents walk the streets as townsfolk, scheduled jobs are glowing hourglasses.</li><li>RTS controls: minimap, selection portrait, a 3×3 command grid with hotkeys, box-select, drag buildings to move them.</li><li>A landscape to the horizon: forest belt, rocks, rivers, beaches and open sea, with dawn, day, dusk, night and weather.</li><li>Themes: Classic, Halloween (dead groves, pumpkins, graves, ghosts), Winter, Christmas in red, green and white, and New Year in black and gold with fireworks, or Auto, which picks by the date.</li><li>Many building kinds for projects (nine more were just added), shown again on the project page, and a map that adapts its quality so a full-screen kingdom stays smooth.</li><li>Buttons that move: hover and press animations across the commands, spells and panels.</li><li>Wandering folk (Gerald the Lost Bard, Old Mags the Swamp Witch, Brother Tobias) say something when clicked.</li><li>The Armoury browses the whole KayKit collection (4,000+ CC0 models) and shows what the kingdom uses.</li></ul>
         <div class="shots">
         <figure class="shot big">
           <a href="screenshots/landscape-day.webp" target="_blank" rel="noopener"><picture><source srcset="screenshots/landscape-day.webp" type="image/webp" /><img src="screenshots/landscape-day.webp" alt="A landscape to the horizon" width="1364" height="738" loading="lazy" decoding="async" /></picture></a>
@@ -534,11 +548,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <p class="lead">How the kingdom was built, told as an illuminated manuscript.</p>
           </div>
         </header>
-        <ul class="feats"><li>Twenty-five chapters, from the Founding to the Pigeon Archive, each opening with its own illustration.</li><li>Drop caps, royal decrees for commits, and the date of each chapter in the margin.</li><li>Chapter navigation, reading progress, a lightbox for the art, and Sir Claude can read each chapter aloud.</li></ul>
+        <ul class="feats"><li>Thirty-one chapters, from the Founding to the Three Librarians, each opening with its own illustration.</li><li>Drop caps, royal decrees for commits, and the date of each chapter in the margin.</li><li>Chapter navigation, reading progress, a lightbox for the art, and Sir Claude can read each chapter aloud.</li></ul>
         <div class="shots">
         <figure class="shot big">
           <a href="screenshots/chronicle.webp" target="_blank" rel="noopener"><picture><source srcset="screenshots/chronicle.webp" type="image/webp" /><img src="screenshots/chronicle.webp" alt="The Chronicle" width="1600" height="1000" loading="lazy" decoding="async" /></picture></a>
-          <figcaption><strong>The Chronicle</strong> The story of Sir Claude and the Kingdom of Many Repos in twenty-five chapters and twenty-five illustrations, as an illuminated manuscript.</figcaption>
+          <figcaption><strong>The Chronicle</strong> The story of Sir Claude and the Kingdom of Many Repos in thirty-one chapters and thirty-one illustrations, as an illuminated manuscript.</figcaption>
         </figure>
         <figure class="shot">
           <a href="screenshots/chronicle-chapter.webp" target="_blank" rel="noopener"><picture><source srcset="screenshots/chronicle-chapter.webp" type="image/webp" /><img src="screenshots/chronicle-chapter.webp" alt="A chapter of the Chronicle" width="1600" height="1000" loading="lazy" decoding="async" /></picture></a>
@@ -548,13 +562,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
     </section>
 
-    <section class="group" id="upcoming">
+    <section class="group" id="library">
       <div class="wrap">
         <header class="ghead">
           <span class="sigil" aria-hidden="true">✧</span>
           <div>
-            <span class="soon">Coming in 0.7.0</span>
-            <h2>Upcoming: Dashboards and the Library</h2>
+            <h2>Dashboards and the Library</h2>
             <p class="lead">Two new wings for the kingdom: a counting house for the numbers of every project, and a library that reads your documentation so you can ask it what it says.</p>
           </div>
         </header>
@@ -583,7 +596,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <figcaption><strong>The library on the map</strong> A small building beside the citadel, with marked ground where the Librarian, the Great Librarian and the King Librarian are found.</figcaption>
         </figure>
         </div>
-        <p class="note">Version 0.7.0 needs Node.js 22.23 or newer: the Library uses the database that is built into Node. The Chronicle grows to 31 chapters with it.</p>
+        <p class="note">The Library needs Node.js 22.23 or newer: it uses the database that is built into Node.</p>
+      </div>
+    </section>
+
+    <section class="group alt" id="upcoming">
+      <div class="wrap">
+        <header class="ghead">
+          <span class="sigil" aria-hidden="true">✧</span>
+          <div>
+            <span class="soon">Coming in 0.9.0</span>
+            <h2>Upcoming: Documentation</h2>
+            <p class="lead">The kingdom has grown many wings. Next, we are going to add documentation.</p>
+          </div>
+        </header>
       </div>
     </section>
 
@@ -596,7 +622,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <li>A Fastify server on <code>127.0.0.1</code> is the only part that touches the disk and starts processes; it checks Host and Origin on every request.</li>
             <li>It scans the parent folders you register, reads Claude Code’s own files read-only for sessions, agents, skills and MCP servers, and keeps its own state in <code>~/.claude-dashboard/</code>.</li>
             <li>Commands and Claude runs (<code>claude -p</code>, stream-json) run in a pty; their output streams to the browser over WebSockets.</li>
-            <li>The Angular UI draws the kingdom with three.js, and the panels, consoles and chat around it. Telegram, voice and the scheduler call the same functions as the UI.</li>
+            <li>The Angular UI draws the kingdom with three.js, and the panels, consoles and chat around it. Telegram, Slack, voice and the scheduler call the same functions as the UI.</li>
           </ol>
         </div>
         <a class="diagram" href="architecture.png" target="_blank" rel="noopener"><img src="architecture.png" alt="Architecture: browser UI, Fastify server, Claude Code CLI, the file system, Telegram and the voice models" loading="lazy" width="2600" height="2431" /></a>
@@ -611,6 +637,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="chip"><b>Kokoro TTS · whisper.cpp</b><span>offline voice in and out</span></div>
             <div class="chip"><b>OpenRouter</b><span>the models in the Proving Grounds</span></div>
             <div class="chip"><b>Telegram Bot API</b><span>the kingdom in your pocket</span></div>
+            <div class="chip"><b>Slack Socket Mode</b><span>tag him in a thread, no public address</span></div>
           </div>
         </div>
       </div>
@@ -620,7 +647,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="wrap">
         <p class="eyebrow">Run it</p>
         <h2>Raise your own kingdom</h2>
-        <p>One command. Needs Node.js 22.12 or newer and the Claude Code CLI, logged in. macOS is the main target.</p>
+        <p>One command. Needs Node.js 22.23 or newer and the Claude Code CLI, logged in. macOS is the main target.</p>
 <pre data-cta="install-command"><code>npx sir-claude                <span class="c"># http://localhost:4300, 127.0.0.1 only</span>
 npx sir-claude --port 4400    <span class="c"># another port</span></code></pre>
         <p class="note">Open the UI, add a parent folder such as <code>~/Sources</code> on the Projects page, and every project up to two levels down appears on the map. The dashboard only reads Claude Code’s files; everything it writes lives in <code>~/.claude-dashboard/</code>. Package: <a href="https://www.npmjs.com/package/sir-claude" target="_blank" rel="noopener">npmjs.com/package/sir-claude</a>.</p>

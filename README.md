@@ -14,7 +14,7 @@ Then open http://localhost:8000.
 
 ## Structure
 
-- `index.html` — the full landing page (hero, kingdom flyover, feature tour, the upcoming section, how-it-works, install, membership)
+- `index.html` — the full landing page (hero, kingdom flyover, feature tour (new: Slack), the upcoming section, how-it-works, install, membership)
 - `img/`, `screenshots/`, `architecture.png` — product screenshots and diagram
 - `robots.txt`, `sitemap.xml`, `favicon.svg` — on-page SEO basics
 - `members/` — members & teams page (what members get, how to request)
